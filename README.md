@@ -15,7 +15,7 @@ The second edition also extends strongly into machine learning for ranking data.
 
 Looking back, it is gratifying to see how vibrant this field has become. What was once viewed as a specialized branch of nonparametric inference now occupies a central position in statistics, machine learning, artificial intelligence, and data science more broadly. We have attempted to preserve the mathematical rigor and unified  perspective of the first edition while incorporating the major advances that have reshaped the subject. Our hope is that this edition will serve both as a reference for established researchers and as an invitation to a new generation of statisticians, computer scientists, and data scientists. The theory of ranking data continues to evolve rapidly, new applications appear with remarkable frequency, and many important questions remain unanswered. The future of the field is exceptionally bright, and we are pleased to contribute to its continuing development through this second edition.
 
-## [Tables of Contents](contents1.pdf)
+## [Tables of Contents](contents2nd.pdf)
 
 ## [Datasets](data.md)
 
